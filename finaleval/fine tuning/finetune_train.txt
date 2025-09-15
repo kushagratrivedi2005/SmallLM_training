@@ -1,0 +1,271 @@
+PS C:\Users\divya\Desktop\Fine_tuning_now\FINAL> python .\finetune_qwen3.py  
+📊 Token distribution:
+   English: 1,352,000,000 (52.0%)
+   Hindi: 1,170,000,000 (45.0%)
+   Mizo: 78,000,000 (3.0%, 4x oversampled)
+   Total: 2,600,000,000 tokens
+📋 Checkpoint keys: ['model', 'config', 'step', 'tokens', 'best_val', 'optim', 'scaler', 'metric']
+📐 Extracted model dimensions: d_model=768, n_kv_heads=4, d_ff=2048
+📊 Token distribution:
+   English: 1,352,000,000 (52.0%)
+   Hindi: 1,170,000,000 (45.0%)
+   Mizo: 78,000,000 (3.0%, 4x oversampled)
+   Total: 2,600,000,000 tokens
+✅ Using configuration from checkpoint
+🔧 Model dimensions: d_model=768, n_layers=12, n_heads=12, n_kv_heads=4, d_ff=2048
+✅ Converted 176 keys for model compatibility
+✅ Loaded checkpoint at step 43400 (tokens 2,844,262,400)
+Step 43450 | Loss 9.8638
+Step 43500 | Loss 7.7811
+Step 43550 | Loss 6.7349
+Step 43600 | Loss 6.2205
+Step 43650 | Loss 6.5018
+Step 43700 | Loss 5.4675
+Step 43750 | Loss 6.0344
+Step 43800 | Loss 6.4645
+Step 43850 | Loss 6.6060
+Step 43900 | Loss 6.3663
+Step 43950 | Loss 5.9002
+Step 44000 | Loss 5.5422
+💾 Saved checkpoint: checkpoints\finetune_step44000.pt
+Step 44050 | Loss 5.9788
+Step 44100 | Loss 5.3181
+Step 44150 | Loss 4.0512
+Step 44200 | Loss 4.7734
+Step 44250 | Loss 3.8821
+Step 44300 | Loss 5.4121
+Step 44350 | Loss 4.6157
+Step 44400 | Loss 3.7892
+Step 44450 | Loss 5.3588
+Step 44500 | Loss 4.2814
+Step 44550 | Loss 5.6462
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PS C:\Users\divya\Desktop\Fine_tuning_now\FINAL> python .\finetune_qwen3.py
+📊 Token distribution:
+   English: 1,352,000,000 (52.0%)
+   Hindi: 1,170,000,000 (45.0%)
+   Mizo: 78,000,000 (3.0%, 4x oversampled)
+   Total: 2,600,000,000 tokens
+📋 Checkpoint keys: ['model', 'config', 'step', 'tokens', 'best_val', 'optim', 'scaler', 'metric']
+📐 Extracted model dimensions: d_model=768, n_kv_heads=4, d_ff=2048
+📊 Token distribution:
+   English: 1,352,000,000 (52.0%)
+   Hindi: 1,170,000,000 (45.0%)
+   Mizo: 78,000,000 (3.0%, 4x oversampled)
+   Total: 2,600,000,000 tokens
+✅ Using configuration from checkpoint
+🔧 Model dimensions: d_model=768, n_layers=12, n_heads=12, n_kv_heads=4, d_ff=2048
+✅ Converted 176 keys for model compatibility
+✅ Loaded checkpoint at step 43400 (tokens 2,844,262,400)
+Starting training...
+Epochs:   0%|                                                                                                                                          | 0/3 [00:00<?, ?it/s]
+🏆 New best model saved with loss: 13.6048                                                                                  | 0/1605 [00:00<?, ?it/s, loss=13.6048, best=inf]
+
+🏆 New best model saved with loss: 13.5435                                                                      | 5/1605 [00:00<03:31,  7.58it/s, loss=13.5435, best=13.6048]
+
+🏆 New best model saved with loss: 12.4787                                                                     | 15/1605 [00:01<02:08, 12.33it/s, loss=12.4787, best=13.5435] 
+
+🏆 New best model saved with loss: 12.0631                                                                     | 17/1605 [00:02<05:19,  4.98it/s, loss=12.0631, best=12.4787] 
+
+🏆 New best model saved with loss: 11.8164                                                                     | 23/1605 [00:04<04:46,  5.52it/s, loss=11.8164, best=12.0631]
+
+🏆 New best model saved with loss: 11.5059                                                                     | 25/1605 [00:05<07:23,  3.56it/s, loss=11.5059, best=11.8164] 
+
+🏆 New best model saved with loss: 11.0681                                                                     | 26/1605 [00:06<10:29,  2.51it/s, loss=11.0681, best=11.5059] 
+
+🏆 New best model saved with loss: 10.7536                                                                     | 32/1605 [00:07<06:08,  4.27it/s, loss=10.7536, best=11.0681] 
+
+🏆 New best model saved with loss: 10.6045                                                                     | 37/1605 [00:08<05:40,  4.61it/s, loss=10.6045, best=10.7536]
+
+🏆 New best model saved with loss: 10.5652                                                                     | 39/1605 [00:10<08:50,  2.95it/s, loss=10.5652, best=10.6045]
+
+🏆 New best model saved with loss: 10.4139                                                                     | 40/1605 [00:11<12:41,  2.06it/s, loss=10.4139, best=10.5652] 
+
+🏆 New best model saved with loss: 10.1699                                                                     | 41/1605 [00:12<15:17,  1.70it/s, loss=10.1699, best=10.4139] 
+
+🏆 New best model saved with loss: 10.0843                                                                     | 42/1605 [00:13<18:03,  1.44it/s, loss=10.0843, best=10.1699] 
+
+🏆 New best model saved with loss: 9.8692                                                                       | 44/1605 [00:14<16:17,  1.60it/s, loss=9.8692, best=10.0843] 
+
+🏆 New best model saved with loss: 9.7705                                                                        | 46/1605 [00:15<15:54,  1.63it/s, loss=9.7705, best=9.8692] 
+
+🏆 New best model saved with loss: 9.1372                                                                        | 48/1605 [00:17<18:53,  1.37it/s, loss=9.1372, best=9.7705] 
+
+🏆 New best model saved with loss: 8.6708                                                                        | 56/1605 [00:20<12:57,  1.99it/s, loss=8.6708, best=9.1372] 
+
+🏆 New best model saved with loss: 8.4514                                                                        | 68/1605 [00:22<03:09,  8.11it/s, loss=8.4514, best=8.6708] 
+
+🏆 New best model saved with loss: 8.3670                                                                        | 70/1605 [00:23<06:02,  4.23it/s, loss=8.3670, best=8.4514]
+
+🏆 New best model saved with loss: 8.0500                                                                        | 72/1605 [00:24<08:10,  3.13it/s, loss=8.0500, best=8.3670]
+
+🏆 New best model saved with loss: 7.9885                                                                        | 73/1605 [00:25<11:15,  2.27it/s, loss=7.9885, best=8.0500] 
+
+🏆 New best model saved with loss: 7.8125                                                                        | 80/1605 [00:27<05:29,  4.63it/s, loss=7.8125, best=7.9885] 
+
+🏆 New best model saved with loss: 7.4835                                                                        | 82/1605 [00:28<08:10,  3.10it/s, loss=7.4835, best=7.8125] 
+
+🏆 New best model saved with loss: 7.1324                                                                        | 89/1605 [00:29<05:00,  5.04it/s, loss=7.1324, best=7.4835] 
+
+🏆 New best model saved with loss: 6.9206                                                                       | 103/1605 [00:40<28:08,  1.12s/it, loss=6.9206, best=7.1324]
+
+🏆 New best model saved with loss: 6.9184                                                                     | 120/1605 [02:08<1:03:44,  2.58s/it, loss=6.9184, best=6.9206] 
+
+🏆 New best model saved with loss: 6.8089                                                                     | 121/1605 [02:09<1:01:43,  2.50s/it, loss=6.8089, best=6.9184] 
+
+🏆 New best model saved with loss: 6.5824                                                                       | 123/1605 [02:12<43:33,  1.76s/it, loss=6.5824, best=6.8089] 
+
+🏆 New best model saved with loss: 6.2216                                                                       | 131/1605 [02:19<23:13,  1.06it/s, loss=6.2216, best=6.5824] 
+
+🏆 New best model saved with loss: 6.1733                                                                       | 157/1605 [02:48<21:27,  1.12it/s, loss=6.1733, best=6.2216] 
+
+🏆 New best model saved with loss: 6.1319                                                                       | 161/1605 [02:56<49:09,  2.04s/it, loss=6.1319, best=6.1733] 
+
+🏆 New best model saved with loss: 6.0087                                                                     | 166/1605 [03:07<1:09:33,  2.90s/it, loss=6.0087, best=6.1319] 
+
+🏆 New best model saved with loss: 5.9479                                                                       | 180/1605 [03:31<55:35,  2.34s/it, loss=5.9479, best=6.0087] 
+
+🏆 New best model saved with loss: 5.7246                                                                       | 203/1605 [04:42<50:13,  2.15s/it, loss=5.7246, best=5.9479] 
+
+🏆 New best model saved with loss: 5.5642                                                                       | 222/1605 [05:50<38:12,  1.66s/it, loss=5.5642, best=5.7246] 
+
+🏆 New best model saved with loss: 5.5595                                                                       | 227/1605 [05:57<30:27,  1.33s/it, loss=5.5595, best=5.5642] 
+
+🏆 New best model saved with loss: 5.4368                                                                       | 232/1605 [06:10<50:46,  2.22s/it, loss=5.4368, best=5.5595] 
+
+🏆 New best model saved with loss: 5.4096                                                                       | 240/1605 [06:18<22:37,  1.01it/s, loss=5.4096, best=5.4368] 
+
+🏆 New best model saved with loss: 5.2637                                                                       | 246/1605 [06:25<22:47,  1.01s/it, loss=5.2637, best=5.4096] 
+
+Epoch 1:  18%|█████████████████▏                                                                              | 288/1605 [12:10<1:38:07,  4.47s/it, loss=6.4998, best=5.2637]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PS C:\Users\divya\Desktop\Fine_tuning_now\FINAL> python .\finetune_qwen3.py
+📊 Token distribution:
+   English: 1,352,000,000 (52.0%)
+   Hindi: 1,170,000,000 (45.0%)
+   Mizo: 78,000,000 (3.0%, 4x oversampled)
+   Total: 2,600,000,000 tokens
+📋 Loaded checkpoint from checkpoints\best_model_finetuned.pt
+📐 Extracted model dimensions: d_model=768, n_kv_heads=4, d_ff=2048
+📊 Token distribution:
+   English: 1,352,000,000 (52.0%)
+   Hindi: 1,170,000,000 (45.0%)
+   Mizo: 78,000,000 (3.0%, 4x oversampled)
+   Total: 2,600,000,000 tokens
+✅ Using configuration from checkpoint
+🔧 Model dimensions: d_model=768, n_layers=12, n_heads=12, n_kv_heads=4, d_ff=2048
+✅ Converted 24 keys for model compatibility
+✅ Loaded checkpoint at step 43712 with loss 4.8729
+✅ Optimizer state restored
+✅ Scaler state restored
+Starting training...
+Epochs:   0%|                                                                                                                                          | 0/3 [00:00<?, ?it/s]
+🏆 New best model saved with loss: 4.4966                                                                        | 34/1605 [00:02<02:02, 12.81it/s, loss=4.4966, best=4.8729]
+
+🏆 New best model saved with loss: 4.4567                                                                        | 77/1605 [00:30<06:43,  3.79it/s, loss=4.4567, best=4.4966]
+
+🏆 New best model saved with loss: 4.0615                                                                        | 91/1605 [00:41<09:11,  2.75it/s, loss=4.0615, best=4.4567]
+
+🏆 New best model saved with loss: 3.4988                                                                       | 200/1605 [01:20<07:20,  3.19it/s, loss=3.4988, best=4.0615]
+
+💾 Saved checkpoint: checkpoints\finetune_step44000.pt                                                          | 286/1605 [02:22<08:43,  2.52it/s, loss=6.3994, best=3.4988]
+💾 Saved latest checkpoint: checkpoints\latest.pt
+
+🏆 New best model saved with loss: 3.2121                                                                       | 407/1605 [03:38<03:34,  5.58it/s, loss=3.2121, best=3.4988]
+
+🏆 New best model saved with loss: 3.1070▋                                                                      | 454/1605 [03:55<05:34,  3.44it/s, loss=3.1070, best=3.2121]
+
+🏆 New best model saved with loss: 3.0623████████▊                                                              | 586/1605 [04:39<01:43,  9.86it/s, loss=3.0623, best=3.1070] 
+
+🏆 New best model saved with loss: 3.0238██████████▊                                                            | 620/1605 [04:47<06:09,  2.67it/s, loss=3.0238, best=3.0623] 
+
+🏆 New best model saved with loss: 2.4732█████████████▊                                                         | 668/1605 [05:14<03:48,  4.11it/s, loss=2.4732, best=3.0238] 
+
+🏆 New best model saved with loss: 2.3980████████████████████▊                                                  | 783/1605 [06:05<03:53,  3.52it/s, loss=2.3980, best=2.4732] 
+
+🏆 New best model saved with loss: 2.3256████████████████████████████████████████████████                      | 1242/1605 [08:49<01:06,  5.44it/s, loss=2.3256, best=2.3980] 
+
+💾 Saved checkpoint: checkpoints\finetune_step45000.pt█████████████████████████████████████▊                   | 1287/1605 [08:58<01:10,  4.50it/s, loss=4.8447, best=2.3256] 
+💾 Saved latest checkpoint: checkpoints\latest.pt
+Epoch 1: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 1605/1605 [10:26<00:00,  2.56it/s, loss=5.1086, best=2.3256]
+Epoch 1: 100%|████████████████████████████████████████████████████████████████████████████████████████████████▉| 1604/1605 [10:26<00:01,  1.03s/it, loss=5.1086, best=2.3256] 
+Epoch 1 completed. Average loss: 4.8059
+
+🔎 Evaluation example:
+Prompt: If it is raining, then the ground is wet. It is currently raining. Is the ground wet?
+Generated: User: If it is raining, then the ground is wet. It is currently raining. Is the ground wet? Assistant:, streets be for reasons
+Epochs:  33%|███████████████████████████████████████████                                                                                      | 1/3 [10:26<20:53, 626.59s/it]
+🏆 New best model saved with loss: 2.1451                                                                         | 2/1605 [00:00<01:52, 14.28it/s, loss=2.1451, best=2.3256] 
+
+🏆 New best model saved with loss: 2.1295                                                                       | 172/1605 [00:40<05:17,  4.51it/s, loss=2.1295, best=2.1451] 
+
+🏆 New best model saved with loss: 2.1111█████████▎                                                             | 594/1605 [02:31<01:32, 10.91it/s, loss=2.1111, best=2.1295] 
+
+💾 Saved checkpoint: checkpoints\finetune_step46000.pt█▋                                                        | 682/1605 [02:52<03:54,  3.94it/s, loss=4.5585, best=2.1111]
+💾 Saved latest checkpoint: checkpoints\latest.pt
+
+🏆 New best model saved with loss: 1.9637██████████████████████████▎                                            | 873/1605 [03:36<04:06,  2.97it/s, loss=1.9637, best=2.1111] 
+
+🏆 New best model saved with loss: 1.9345█████████████████████████████████████████▋                            | 1137/1605 [04:30<00:57,  8.07it/s, loss=1.9345, best=1.9637] 
+
+🏆 New best model saved with loss: 1.8410█████████████████████████████████████████████████████████████▎        | 1462/1605 [05:43<00:16,  8.43it/s, loss=1.8410, best=1.9345] 
+Epoch 2: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 1605/1605 [06:08<00:00,  4.36it/s, loss=3.8988, best=1.8410]
+Epoch 2: 100%|████████████████████████████████████████████████████████████████████████████████████████████████▉| 1604/1605 [06:08<00:00,  3.01it/s, loss=3.8988, best=1.8410]
+Epoch 2 completed. Average loss: 4.0043
+
+🔎 Evaluation example:
+Prompt: If it is raining, then the ground is wet. It is currently raining. Is the ground wet?
+Generated: User: If it is raining, then the ground is wet. It is currently raining. Is the ground wet? Assistant:, ground ground ground ground ground
+Epochs:  67%|██████████████████████████████████████████████████████████████████████████████████████                                           | 2/3 [16:34<07:54, 474.70s/it]
+🏆 New best model saved with loss: 1.4921                                                                        | 23/1605 [00:05<04:00,  6.57it/s, loss=1.4921, best=1.8410] 
+
+💾 Saved checkpoint: checkpoints\finetune_step47000.pt                                                           | 77/1605 [00:15<03:47,  6.72it/s, loss=3.4514, best=1.4921] 
+💾 Saved latest checkpoint: checkpoints\latest.pt
+
+💾 Saved checkpoint: checkpoints\finetune_step48000.pt█████████████████████████                                | 1077/1605 [03:45<02:01,  4.34it/s, loss=2.8208, best=1.4921] 
+💾 Saved latest checkpoint: checkpoints\latest.pt
+Epoch 3: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 1605/1605 [05:25<00:00,  4.93it/s, loss=2.5286, best=1.4921]
+Epoch 3: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 1605/1605 [05:25<00:00,  6.51it/s, loss=2.5286, best=1.4921] 
+Epoch 3 completed. Average loss: 3.6058
+
+🔎 Evaluation example:
+Prompt: If it is raining, then the ground is wet. It is currently raining. Is the ground wet?
+Generated: User: If it is raining, then the ground is wet. It is currently raining. Is the ground wet? Assistant:, ground wet
+Epochs: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 3/3 [22:00<00:00, 440.22s/it]
+Training complete! Best model saved with loss: 1.4921

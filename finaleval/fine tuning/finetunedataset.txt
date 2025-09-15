@@ -1,0 +1,498 @@
+Switching to next model: 'gemini-2.5-pro'
+Generating Samples (gemini-2.5-pro):  32%|███████████████▉                                 | 1620/5000 [7:11:03<2:43:46,  2.91s/it]
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 12.87 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+Generating Samples (gemini-2.5-pro):  34%|████████████████▍                                | 1680/5000 [7:14:15<2:35:57,  2.82s/it]
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 14.31 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 21.64 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 42.69 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+Generating Samples (gemini-2.5-pro):  34%|████████████████▊                                | 1720/5000 [7:17:44<3:16:30,  3.59s/it]
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 13.40 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 24.74 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+Generating Samples (gemini-2.5-pro):  35%|█████████████████                                | 1740/5000 [7:19:54<4:16:46,  4.73s/it]
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 11.03 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 20.50 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+Generating Samples (gemini-2.5-pro):  35%|█████████████████▏                               | 1760/5000 [7:21:19<3:53:39,  4.33s/it]
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 12.75 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 24.10 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 44.40 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 83.03 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 162.31 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 322.11 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+Generating Samples (gemini-2.5-pro):  35%|████████████████▉                               | 1770/5000 [7:32:57<21:30:37, 23.97s/it]
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 14.21 seconds before retrying...
+Generating Samples (gemini-1.5-flash):  36%|████████████████▍                             | 1780/5000 [7:33:17<15:32:37, 17.38s/it]
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+Generating Samples (gemini-2.5-pro):  36%|█████████████████▏                              | 1790/5000 [7:33:34<11:18:39, 12.69s/it]
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 13.45 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 22.32 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 43.80 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 83.56 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 161.21 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 322.09 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 640.11 seconds before retrying...
+
+An unexpected error occurred: 504 Deadline Exceeded. Retrying after a delay...
+Generating Samples (gemini-1.5-flash):  36%|███████████████▊                            | 1800/5000 [9:53:15<231:22:45, 260.30s/it]
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+Generating Samples (gemini-2.5-pro):  36%|████████████████▋                             | 1820/5000 [9:54:00<113:39:44, 128.67s/it]
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 10.38 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 22.08 seconds before retrying...
+Generating Samples (gemini-1.5-flash):  37%|████████████████▊                             | 1830/5000 [9:54:41<80:23:39, 91.30s/it]
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 14.51 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 20.13 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 42.92 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 82.14 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 160.74 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 321.39 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 642.24 seconds before retrying...
+Generating Samples (gemini-1.5-flash):  37%|████████████████▏                           | 1840/5000 [10:16:34<90:39:54, 103.29s/it]
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+Generating Samples (gemini-2.5-pro):  37%|█████████████████▍                             | 1850/5000 [10:16:54<63:48:08, 72.92s/it]
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 10.52 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 24.94 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 41.67 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 81.62 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 164.33 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 322.18 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 641.94 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 903.44 seconds before retrying...
+
+Quota exceeded for model 'gemini-1.5-flash'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-1.5-pro'
+
+Quota exceeded for model 'gemini-1.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+Switching to next model: 'gemini-2.5-pro'
+
+Quota exceeded for model 'gemini-2.5-pro'. Details: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+
+All models in the pool have hit their quota. Waiting for 900.79 seconds before retrying...
+Generating Samples (gemini-2.5-pro):  37%|█████████████████▍                             | 1850/5000 [11:16:57<24:51:12, 28.40s/it]
+Traceback (most recent call last):
+  File "/Users/hellgamerhell/Downloads/Mini Project LMA/FINAL/generate_logical_dataset.py", line 105, in main
+    response = model.generate_content(prompt_template)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+               ^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 293, in retry_wrapped_func
+    return retry_target(
+           ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 153, in retry_target
+    _retry_error_helper(
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/google/api_core/retry/retry_base.py", line 212, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 144, in retry_target
+    result = target()
+             ^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/google/api_core/grpc_helpers.py", line 78, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 45
+}
+]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/hellgamerhell/Downloads/Mini Project LMA/FINAL/generate_logical_dataset.py", line 152, in <module>
+    main()
+  File "/Users/hellgamerhell/Downloads/Mini Project LMA/FINAL/generate_logical_dataset.py", line 133, in main
+    time.sleep(total_delay)
+KeyboardInterrupt
+
+
+
+
+
+
+⚠️  Skipping malformed object: {
+ "category": "Sentence Structure & Syntax",
+ "prompt": "Unscramble this sentence: \"x 5 spent Mont...
+⚠️  Skipping malformed object: {
+ "category": "Sentence Structure & Syntax",
+ "prompt": "Unscramble this sentence: \"are of eating ...
+⚠️  Skipping malformed object: {
+ "category": "Sentence Structure & Syntax",
+ "prompt": "Unscramble this sentence: \"Region thirtee...
+⚠️  Skipping malformed object: {
+ "category": "Sentence Structure & Syntax",
+ "prompt": "Unscramble this sentence: \"more southeast...
+⚠️  Skipping malformed object: {
+ "category": "Sentence Structure & Syntax",
+ "prompt": "Unscramble this sentence: \"yard signs, ll...
+✅ Loaded: 4882 from reasoning_dataset_hi.json
+✅ Loaded: 4882 from reasoning_dataset.json
+✅ Loaded: 4491 from unscramble_dataset_fixed.jsonl
+✅ Loaded: 5000 from unscramble_dataset_hindi.jsonl
+🔗 Total objects to merge: 19255
+✅ Successfully saved 19255 objects to merged_dataset.json
+📊 Objects by category:
+   Logical and Causal Reasoning: 9764
+   Sentence Structure & Syntax: 9491
+
+🎉 Merge completed successfully!
+📊 Output file: merged_dataset.json (7.8M)
+📝 Format: Clean JSON array with proper formatting
+
+✅ Issues fixed:
+   🔧 Control characters removed
+   🔧 Multi-line strings properly escaped
+   🔧 Proper JSON array structure
+   🔧 No stray commas or newlines
+
+✅ Your merged dataset is ready!
