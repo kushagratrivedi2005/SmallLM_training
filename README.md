@@ -1,22 +1,97 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/C8cH05zS)
 
 
-# Mini Project Report
+# Multilingual Small Language Model (SLM) - Final Report
 
 **Name**: Kushagra Trivedi  
 **Roll Number**: 2023101048  
 **Course**: LMA  
-**Type**: Mini Project  
+**Type**: Mini Project - Final Evaluation  
 
 ---
 
 ## 📌 Project Overview
-This mini project trains a multilingual **SentencePiece tokenizer** for three languages:  
+This project implements a complete pipeline for training a multilingual **Small Language Model (SLM)** for three languages:  
 - **English** (Latin script) – from AllenAI C4 dataset  
 - **Hindi** (Devanagari script) – from AI4Bharat Sangraha verified dataset  
 - **Mizo** (Mizo language, Latin-based script) – from curated local corpora and research datasets  
 
-**Target**: A **40k vocabulary tokenizer** designed for training a **100–150M parameter Small Language Model (SLM)** using the **Qwen-3 architecture**.
+**Completed Phases**:
+1. **Tokenizer Training**: 40k vocabulary SentencePiece tokenizer
+2. **Model Pretraining**: 150M parameter Qwen-3 architecture SLM
+3. **Fine-tuning**: Reasoning task adaptation with logical datasets
+4. **Evaluation**: Comprehensive analysis of model performance across languages
+
+## 🎯 Final Report Structure
+
+### Approach & Methodology
+- **Tokenizer Design**: Multilingual SentencePiece with balanced vocabulary distribution
+- **Model Architecture**: Qwen-3 inspired transformer with 150M parameters
+- **Training Strategy**: Streaming multilingual pretraining followed by task-specific fine-tuning
+- **Evaluation Framework**: Perplexity, BLEU scores, accuracy metrics, and error analysis
+
+### Experiments Conducted
+1. **Multilingual Tokenizer Training**: 40k vocabulary across English, Hindi, Mizo
+2. **Model Pretraining**: 2.8B tokens processed with hybrid optimization
+3. **Fine-tuning Experiments**: Reasoning tasks with logical datasets
+4. **Comprehensive Evaluation**: Cross-linguistic performance analysis
+
+---
+
+## 📁 Project Directory Structure
+
+```
+finaleval/
+├── data collection and preprocessing/
+│   ├── sources.md                    # Data source documentation
+│   └── report.md                     # Data preprocessing report
+├── tokenizer/
+│   ├── token_stats.txt              # Tokenizer analysis results
+│   └── multilingual_tokenizer.model # Trained SentencePiece model
+├── Model pretraining/
+│   ├── lma_training_log.txt         # Training logs and metrics
+│   └── model.txt                    # Model configuration details
+├── fine tuning/
+│   ├── finetune_train.txt           # Fine-tuning training logs
+│   └── finetunedataset.txt          # Fine-tuning dataset information
+├── Evaluation/
+│   └── evaluation_results/
+│       └── evaluation_report.txt    # Comprehensive evaluation results
+└── LMA mini project.pdf             # Final report document
+```
+
+## 🔗 External Resources
+
+### Model Checkpoints
+- **Pretrained & Fine-tuned Models**: [Google Drive Link](https://drive.google.com/file/d/1k9t0zTnOPld-mIyZ8FwC_K2L8iNWb-gl/view?usp=drive_link)
+  - Contains best.pt (pretrained model)
+  - Contains best_model_finetuned.pt (fine-tuned model)
+  - Contains checkpoint backups and training states
+
+### Training Data
+- **Preprocessed Training Corpora**: [Google Drive Link](https://drive.google.com/file/d/1F48RwECLVbSdZmsF-UbPsEXCI2G2JWTX/view?usp=drive_link)
+  - English training data (output/english_train.txt)
+  - Hindi training data (output/hindi_train.txt)
+  - Mizo training data (output/mizo_train.txt)
+  - Validation and test splits for all languages
+
+---
+
+## 📋 Final Evaluation Results
+
+### Model Performance Summary
+- **Pretrained Model**: 150M parameters, trained on 2.8B tokens
+- **English Test Perplexity**: 89.47
+- **Hindi Test Perplexity**: 26.40
+- **Mizo Test Perplexity**: 74.99
+- **Fine-tuned Model BLEU Score**: 0.0211 (improved from 0.0034)
+- **Character Error Rate**: 1.3537 (fine-tuned) vs 8.0015 (pretrained)
+
+### Key Findings
+- Hindi shows the best perplexity performance among the three languages
+- Fine-tuning significantly improved generation quality and reduced character errors
+- The model demonstrates cross-lingual understanding capabilities
+- Error analysis reveals common patterns in generation failures
 
 ---
 
@@ -145,16 +220,26 @@ dataset = load_dataset("allenai/c4", "en", split="train", streaming=True)
 
 ## Future Work
 
-Based on the course design and current progress, the following steps remain:
+Based on the comprehensive evaluation results, potential areas for improvement include:
 
-- **Phase 3: Model Pretraining**  
-  Train an autoregressive Small Language Model (SLM) with **100–150M parameters** using the curated English, Hindi, and Mizo corpus. This will be aligned with the **Qwen-3 architecture** but scaled down for efficiency. Checkpointing will be implemented to handle training constraints on available compute (e.g., Colab/Kaggle GPUs).
+- **Enhanced Fine-tuning**: Experiment with different fine-tuning strategies and learning rates
+- **Cross-lingual Transfer**: Investigate knowledge transfer between languages
+- **Error Pattern Analysis**: Deeper analysis of generation failure modes
+- **Vocabulary Optimization**: Further optimize tokenizer vocabulary distribution
+- **Task-specific Adaptation**: Explore adaptation to other reasoning tasks
 
-- **Phase 4: Fine-tuning on Reasoning Tasks**  
-  Adapt the pretrained model to reasoning-based tasks provided in the course (e.g., spelling correction, word formation, and basic logical text generation). Data will be prepared using chat-style templates while avoiding overfitting or task memorization.
+---
 
-- **Phase 5: Evaluation and Analysis**  
-  Evaluate the pretrained and fine-tuned models using perplexity and accuracy. Perform detailed error analysis to study failure cases in multilingual contexts (especially for Mizo). Compare tokenization efficiency across languages.
+## 📚 Data Sources Documentation
+
+This project utilizes carefully curated multilingual datasets from verified sources. Detailed information about data collection, preprocessing, and source attribution can be found in the `finaleval/data collection and preprocessing/sources.md` file.
+
+### Data Source Summary
+- **English**: AllenAI C4 dataset (streaming)
+- **Hindi**: AI4Bharat Sangraha verified dataset  
+- **Mizo**: Research datasets and curated corpora from academic sources
+
+All data preprocessing steps, filtering criteria, and quality assurance measures are documented in the evaluation folder.
 
 ---
 
