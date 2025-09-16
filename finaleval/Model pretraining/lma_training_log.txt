@@ -1,0 +1,132 @@
+hellgamerhell@Kushagras-Air tokenizer % python lma.py --target-tokens 2800000000 --global-batch 32
+[2025-09-16 06:48:52] CUDA available: devices=1 current=0 name=NVIDIA RTX 3090
+[2025-09-16 06:48:52] PyTorch version: 2.0.1+cu118
+[2025-09-16 06:48:53] Loading SentencePiece tokenizer from multilingual_tokenizer.model...
+[2025-09-16 06:48:54] Vocab size: 32000
+[2025-09-16 06:48:54] Special tokens: PAD=0, UNK=1, BOS=2, EOS=3
+[2025-09-16 06:48:54] Tokenizer loaded successfully
+[2025-09-16 06:48:55] Model params: 145.28M
+[2025-09-16 06:48:55] Model architecture: Qwen-style RoPE, GQA, RMSNorm, SwiGLU, weight tying
+[2025-09-16 06:48:55] Initializing optimizer: AdamW (lr=0.0003, weight_decay=0.1, betas=(0.9, 0.95))
+[2025-09-16 06:48:55] Gradient checkpointing: enabled
+[2025-09-16 06:48:55] AMP: enabled
+[2025-09-16 06:48:55] [PackedDataset train] Init langs=['hindi', 'english', 'mizo'] seq_len=2048 sampling_window=1000
+[2025-09-16 06:48:55] [PackedDataset train] Weights: {'hindi': 0.3, 'english': 0.5, 'mizo': 0.2}
+[2025-09-16 06:48:55] [PackedDataset train] Loaded 15834 lines for hindi
+[2025-09-16 06:48:56] [PackedDataset train] Loaded 32105 lines for english
+[2025-09-16 06:48:56] [PackedDataset train] Loaded 7621 lines for mizo
+[2025-09-16 06:48:56] [PackedDataset train] Built schedule len=1000 counts={'hindi': 300, 'english': 500, 'mizo': 200}
+[2025-09-16 06:48:56] [PackedDataset train] First 20 schedule slots: ['english', 'hindi', 'mizo', 'english'...]
+[2025-09-16 06:48:56] Creating validation dataset...
+[2025-09-16 06:48:56] [PackedDataset val] Init langs=['hindi', 'english', 'mizo'] seq_len=2048 sampling_window=1000
+[2025-09-16 06:48:56] [PackedDataset val] Weights: {'hindi': 0.3, 'english': 0.5, 'mizo': 0.2}
+[2025-09-16 06:48:56] [PackedDataset val] Loaded dataset successfully
+[2025-09-16 06:48:57] Creating directory: checkpoints
+[2025-09-16 06:48:57] Start fresh training run.
+[2025-09-16 06:48:57] Target tokens ~2,801,664,000 | steps 4750 | tokens/step 589,824
+[2025-09-16 06:48:57] EVAL_INTERVAL=475 CKPT_INTERVAL=500
+[2025-09-16 06:48:57] Warmup steps: 475
+[2025-09-16 06:48:57] Starting training...
+[2025-09-16 06:48:57] step 1/4750 | tokens 589,824 | loss 4.6434 | train_ma 4.5574 | lr 6.32e-07 | dt 1.40s | throughput 420,751 tok/s ETA 1.85h
+[2025-09-16 06:48:58] [eval] step 1 val_loss 4.6471 ppl 54.60 ETA 1.85h
+[2025-09-16 06:48:58]   saved new best (val_loss)
+[2025-09-16 06:48:58]   Checkpoint saved to checkpoints/best.pt
+[2025-09-16 06:48:58]   Pruning old checkpoints...
+[2025-09-16 06:50:15] step 51/4750 | tokens 30,081,024 | loss 4.5365 | train_ma 4.5490 | lr 3.22e-05 | dt 1.58s | throughput 374,327 tok/s ETA 1.94h
+[2025-09-16 06:51:34] step 101/4750 | tokens 59,572,224 | loss 4.4097 | train_ma 4.4933 | lr 6.38e-05 | dt 1.69s | throughput 349,631 tok/s ETA 2.01h
+[2025-09-16 06:52:58] step 151/4750 | tokens 89,063,424 | loss 4.0950 | train_ma 4.3340 | lr 9.54e-05 | dt 1.72s | throughput 343,398 tok/s ETA 2.04h
+[2025-09-16 06:54:24] step 201/4750 | tokens 118,554,624 | loss 3.9836 | train_ma 4.1938 | lr 1.27e-04 | dt 1.77s | throughput 333,194 tok/s ETA 2.06h
+[2025-09-16 06:55:53] step 251/4750 | tokens 148,045,824 | loss 4.0410 | train_ma 4.1327 | lr 1.59e-04 | dt 1.39s | throughput 425,114 tok/s ETA 1.99h
+[2025-09-16 06:57:02] step 301/4750 | tokens 177,537,024 | loss 3.9905 | train_ma 4.0758 | lr 1.90e-04 | dt 1.65s | throughput 356,843 tok/s ETA 1.98h
+[2025-09-16 06:58:25] step 351/4750 | tokens 207,028,224 | loss 3.8273 | train_ma 3.9764 | lr 2.22e-04 | dt 1.81s | throughput 325,454 tok/s ETA 1.99h
+[2025-09-16 06:59:55] step 401/4750 | tokens 236,519,424 | loss 3.7339 | train_ma 3.8794 | lr 2.53e-04 | dt 1.95s | throughput 302,349 tok/s ETA 2.01h
+[2025-09-16 07:01:33] step 451/4750 | tokens 266,010,624 | loss 3.6552 | train_ma 3.7897 | lr 2.85e-04 | dt 1.44s | throughput 410,837 tok/s ETA 1.96h
+[2025-09-16 07:02:45] step 501/4750 | tokens 295,501,824 | loss 3.4458 | train_ma 3.6521 | lr 3.00e-04 | dt 1.51s | throughput 390,468 tok/s ETA 1.92h
+[2025-09-16 07:04:00] step 551/4750 | tokens 324,993,024 | loss 3.2746 | train_ma 3.5011 | lr 3.00e-04 | dt 1.96s | throughput 301,230 tok/s ETA 1.93h
+[2025-09-16 07:05:38] step 601/4750 | tokens 354,484,224 | loss 3.1898 | train_ma 3.3766 | lr 2.99e-04 | dt 1.87s | throughput 315,312 tok/s ETA 1.93h
+[2025-09-16 07:07:12] step 651/4750 | tokens 383,975,424 | loss 3.1612 | train_ma 3.2904 | lr 2.99e-04 | dt 2.00s | throughput 294,531 tok/s ETA 1.93h
+[2025-09-16 07:08:52] step 701/4750 | tokens 413,466,624 | loss 3.0299 | train_ma 3.1862 | lr 2.98e-04 | dt 1.71s | throughput 345,836 tok/s ETA 1.91h
+[2025-09-16 07:10:17] step 751/4750 | tokens 442,957,824 | loss 2.9074 | train_ma 3.0747 | lr 2.97e-04 | dt 1.75s | throughput 337,571 tok/s ETA 1.89h
+[2025-09-16 07:11:44] step 801/4750 | tokens 472,449,024 | loss 2.8609 | train_ma 2.9892 | lr 2.96e-04 | dt 1.92s | throughput 306,983 tok/s ETA 1.88h
+[2025-09-16 07:13:20] step 851/4750 | tokens 501,940,224 | loss 2.6559 | train_ma 2.8559 | lr 2.94e-04 | dt 1.89s | throughput 312,001 tok/s ETA 1.87h
+[2025-09-16 07:14:55] step 901/4750 | tokens 531,431,424 | loss 2.6644 | train_ma 2.7793 | lr 2.93e-04 | dt 1.55s | throughput 380,672 tok/s ETA 1.83h
+[2025-09-16 07:16:12] step 951/4750 | tokens 560,922,624 | loss 2.4247 | train_ma 2.7084 | lr 2.91e-04 | dt 1.99s | throughput 296,171 tok/s ETA 1.82h
+[2025-09-16 07:17:52] step 1001/4750 | tokens 590,413,824 | loss 2.5723 | train_ma 2.6811 | lr 2.89e-04 | dt 2.00s | throughput 295,299 tok/s ETA 1.81h
+[2025-09-16 07:19:32] step 1051/4750 | tokens 619,905,024 | loss 2.4532 | train_ma 2.6356 | lr 2.87e-04 | dt 1.71s | throughput 344,548 tok/s ETA 1.79h
+[2025-09-16 07:20:57] step 1101/4750 | tokens 649,396,224 | loss 2.4357 | train_ma 2.5956 | lr 2.84e-04 | dt 1.89s | throughput 312,376 tok/s ETA 1.77h
+[2025-09-16 07:22:32] step 1151/4750 | tokens 678,887,424 | loss 2.5116 | train_ma 2.5788 | lr 2.82e-04 | dt 1.64s | throughput 359,887 tok/s ETA 1.74h
+[2025-09-16 07:23:54] step 1201/4750 | tokens 708,378,624 | loss 2.4827 | train_ma 2.5596 | lr 2.79e-04 | dt 1.59s | throughput 371,776 tok/s ETA 1.71h
+[2025-09-16 07:25:13] step 1251/4750 | tokens 737,869,824 | loss 2.3669 | train_ma 2.5210 | lr 2.76e-04 | dt 2.03s | throughput 289,948 tok/s ETA 1.70h
+[2025-09-16 07:26:55] step 1301/4750 | tokens 767,361,024 | loss 2.3929 | train_ma 2.4954 | lr 2.73e-04 | dt 1.95s | throughput 301,836 tok/s ETA 1.68h
+[2025-09-16 07:28:33] step 1351/4750 | tokens 796,852,224 | loss 2.3857 | train_ma 2.4735 | lr 2.70e-04 | dt 1.94s | throughput 304,363 tok/s ETA 1.66h
+[2025-09-16 07:30:09] step 1401/4750 | tokens 826,343,424 | loss 2.3350 | train_ma 2.4458 | lr 2.67e-04 | dt 1.56s | throughput 379,147 tok/s ETA 1.63h
+[2025-09-16 07:31:27] step 1451/4750 | tokens 855,834,624 | loss 2.2749 | train_ma 2.4116 | lr 2.63e-04 | dt 1.79s | throughput 330,004 tok/s ETA 1.61h
+[2025-09-16 07:32:57] step 1501/4750 | tokens 885,325,824 | loss 2.2853 | train_ma 2.3863 | lr 2.59e-04 | dt 1.63s | throughput 361,714 tok/s ETA 1.58h
+[2025-09-16 07:34:18] step 1551/4750 | tokens 914,817,024 | loss 2.2509 | train_ma 2.3592 | lr 2.55e-04 | dt 1.77s | throughput 332,533 tok/s ETA 1.56h
+[2025-09-16 07:35:47] step 1601/4750 | tokens 944,308,224 | loss 2.2403 | train_ma 2.3354 | lr 2.52e-04 | dt 1.64s | throughput 359,500 tok/s ETA 1.53h
+[2025-09-16 07:37:09] step 1651/4750 | tokens 973,799,424 | loss 2.2255 | train_ma 2.3135 | lr 2.47e-04 | dt 1.53s | throughput 384,660 tok/s ETA 1.50h
+[2025-09-16 07:38:26] step 1701/4750 | tokens 1,003,290,624 | loss 2.2076 | train_ma 2.2923 | lr 2.43e-04 | dt 1.95s | throughput 302,544 tok/s ETA 1.48h
+[2025-09-16 07:40:03] step 1751/4750 | tokens 1,032,781,824 | loss 2.1700 | train_ma 2.2678 | lr 2.39e-04 | dt 1.99s | throughput 296,985 tok/s ETA 1.46h
+[2025-09-16 07:41:42] step 1801/4750 | tokens 1,062,273,024 | loss 1.9782 | train_ma 2.2099 | lr 2.34e-04 | dt 1.84s | throughput 319,914 tok/s ETA 1.44h
+[2025-09-16 07:43:14] step 1851/4750 | tokens 1,091,764,224 | loss 2.0490 | train_ma 2.1777 | lr 2.30e-04 | dt 1.87s | throughput 316,254 tok/s ETA 1.42h
+[2025-09-16 07:44:48] step 1901/4750 | tokens 1,121,255,424 | loss 1.9958 | train_ma 2.1413 | lr 2.25e-04 | dt 1.49s | throughput 395,533 tok/s ETA 1.39h
+[2025-09-16 07:46:02] step 1951/4750 | tokens 1,150,746,624 | loss 2.0411 | train_ma 2.1213 | lr 2.20e-04 | dt 1.52s | throughput 389,227 tok/s ETA 1.36h
+[2025-09-16 07:47:18] step 2001/4750 | tokens 1,180,237,824 | loss 1.9289 | train_ma 2.0828 | lr 2.15e-04 | dt 1.98s | throughput 297,617 tok/s ETA 1.34h
+[2025-09-16 07:48:57] step 2051/4750 | tokens 1,209,729,024 | loss 2.0351 | train_ma 2.0733 | lr 2.10e-04 | dt 1.84s | throughput 320,588 tok/s ETA 1.32h
+[2025-09-16 07:50:29] step 2101/4750 | tokens 1,239,220,224 | loss 1.8689 | train_ma 2.0324 | lr 2.05e-04 | dt 2.10s | throughput 281,234 tok/s ETA 1.30h
+[2025-09-16 07:52:14] step 2151/4750 | tokens 1,268,711,424 | loss 1.8927 | train_ma 2.0045 | lr 2.00e-04 | dt 1.60s | throughput 367,883 tok/s ETA 1.27h
+[2025-09-16 07:53:34] step 2201/4750 | tokens 1,298,202,624 | loss 1.8580 | train_ma 1.9752 | lr 1.95e-04 | dt 1.60s | throughput 367,788 tok/s ETA 1.24h
+[2025-09-16 07:54:54] step 2251/4750 | tokens 1,327,693,824 | loss 1.8343 | train_ma 1.9470 | lr 1.89e-04 | dt 1.72s | throughput 342,563 tok/s ETA 1.22h
+[2025-09-16 07:56:20] step 2301/4750 | tokens 1,357,185,024 | loss 1.8632 | train_ma 1.9302 | lr 1.84e-04 | dt 1.75s | throughput 337,385 tok/s ETA 1.19h
+[2025-09-16 07:57:48] step 2351/4750 | tokens 1,386,676,224 | loss 1.8051 | train_ma 1.9052 | lr 1.79e-04 | dt 1.73s | throughput 340,296 tok/s ETA 1.17h
+[2025-09-16 07:59:15] step 2401/4750 | tokens 1,416,167,424 | loss 1.7433 | train_ma 1.8728 | lr 1.73e-04 | dt 2.04s | throughput 288,826 tok/s ETA 1.15h
+[2025-09-16 08:00:57] step 2451/4750 | tokens 1,445,658,624 | loss 1.7253 | train_ma 1.8433 | lr 1.68e-04 | dt 1.62s | throughput 364,324 tok/s ETA 1.12h
+[2025-09-16 08:02:18] step 2501/4750 | tokens 1,475,149,824 | loss 1.7616 | train_ma 1.8270 | lr 1.62e-04 | dt 1.72s | throughput 343,191 tok/s ETA 1.10h
+[2025-09-16 08:03:43] step 2551/4750 | tokens 1,504,641,024 | loss 1.7628 | train_ma 1.8142 | lr 1.57e-04 | dt 1.52s | throughput 387,721 tok/s ETA 1.08h
+[2025-09-16 08:05:00] step 2601/4750 | tokens 1,534,132,224 | loss 1.6407 | train_ma 1.7795 | lr 1.51e-04 | dt 1.73s | throughput 341,097 tok/s ETA 1.05h
+[2025-09-16 08:06:26] step 2651/4750 | tokens 1,563,623,424 | loss 1.6994 | train_ma 1.7634 | lr 1.46e-04 | dt 1.84s | throughput 321,209 tok/s ETA 1.03h
+[2025-09-16 08:07:58] step 2701/4750 | tokens 1,593,114,624 | loss 1.6271 | train_ma 1.7362 | lr 1.40e-04 | dt 1.80s | throughput 327,668 tok/s ETA 1.01h
+[2025-09-16 08:09:28] step 2751/4750 | tokens 1,622,605,824 | loss 1.5761 | train_ma 1.7042 | lr 1.35e-04 | dt 2.00s | throughput 294,291 tok/s ETA 59.3m
+[2025-09-16 08:11:08] step 2801/4750 | tokens 1,652,097,024 | loss 1.5620 | train_ma 1.6757 | lr 1.29e-04 | dt 2.03s | throughput 290,068 tok/s ETA 58.0m
+[2025-09-16 08:12:50] step 2851/4750 | tokens 1,681,588,224 | loss 1.5760 | train_ma 1.6658 | lr 1.24e-04 | dt 1.72s | throughput 342,638 tok/s ETA 56.5m
+[2025-09-16 08:14:16] step 2901/4750 | tokens 1,711,079,424 | loss 1.5401 | train_ma 1.6532 | lr 1.18e-04 | dt 1.67s | throughput 352,375 tok/s ETA 54.8m
+[2025-09-16 08:15:39] step 2951/4750 | tokens 1,740,570,624 | loss 1.4320 | train_ma 1.6311 | lr 1.13e-04 | dt 2.12s | throughput 278,617 tok/s ETA 53.7m
+[2025-09-16 08:17:25] step 3001/4750 | tokens 1,770,061,824 | loss 1.4386 | train_ma 1.6118 | lr 1.08e-04 | dt 1.63s | throughput 362,445 tok/s ETA 52.3m
+[2025-09-16 08:18:47] step 3051/4750 | tokens 1,799,553,024 | loss 1.4999 | train_ma 1.6006 | lr 1.02e-04 | dt 1.93s | throughput 305,239 tok/s ETA 50.8m
+[2025-09-16 08:20:23] step 3101/4750 | tokens 1,829,044,224 | loss 1.4124 | train_ma 1.5818 | lr 9.73e-05 | dt 2.02s | throughput 291,632 tok/s ETA 49.4m
+[2025-09-16 08:22:04] step 3151/4750 | tokens 1,858,535,424 | loss 1.5050 | train_ma 1.5741 | lr 9.22e-05 | dt 2.11s | throughput 279,783 tok/s ETA 48.0m
+[2025-09-16 08:23:50] step 3201/4750 | tokens 1,888,026,624 | loss 1.4211 | train_ma 1.5588 | lr 8.71e-05 | dt 2.09s | throughput 282,545 tok/s ETA 46.6m
+[2025-09-16 08:25:34] step 3251/4750 | tokens 1,917,517,824 | loss 1.3474 | train_ma 1.5377 | lr 8.22e-05 | dt 2.03s | throughput 290,481 tok/s ETA 45.3m
+[2025-09-16 08:27:16] step 3301/4750 | tokens 1,947,009,024 | loss 1.3427 | train_ma 1.5182 | lr 7.73e-05 | dt 1.85s | throughput 318,729 tok/s ETA 43.7m
+[2025-09-16 08:28:48] step 3351/4750 | tokens 1,976,500,224 | loss 1.4392 | train_ma 1.5103 | lr 7.25e-05 | dt 2.10s | throughput 280,674 tok/s ETA 42.3m
+[2025-09-16 08:30:33] step 3401/4750 | tokens 2,005,991,424 | loss 1.4162 | train_ma 1.5009 | lr 6.79e-05 | dt 2.01s | throughput 293,922 tok/s ETA 41.0m
+[2025-09-16 08:32:14] step 3451/4750 | tokens 2,035,482,624 | loss 1.3564 | train_ma 1.4864 | lr 6.33e-05 | dt 1.96s | throughput 301,160 tok/s ETA 39.5m
+[2025-09-16 08:33:52] step 3501/4750 | tokens 2,064,973,824 | loss 1.4036 | train_ma 1.4781 | lr 5.89e-05 | dt 2.06s | throughput 285,990 tok/s ETA 38.0m
+[2025-09-16 08:35:35] step 3551/4750 | tokens 2,094,465,024 | loss 1.3429 | train_ma 1.4646 | lr 5.46e-05 | dt 1.99s | throughput 296,235 tok/s ETA 36.6m
+[2025-09-16 08:37:14] step 3601/4750 | tokens 2,123,956,224 | loss 1.3572 | train_ma 1.4539 | lr 5.04e-05 | dt 1.69s | throughput 349,584 tok/s ETA 35.0m
+[2025-09-16 08:38:39] step 3651/4750 | tokens 2,153,447,424 | loss 1.3742 | train_ma 1.4459 | lr 4.63e-05 | dt 1.61s | throughput 366,244 tok/s ETA 33.4m
+[2025-09-16 08:39:59] step 3701/4750 | tokens 2,182,938,624 | loss 1.2309 | train_ma 1.4244 | lr 4.24e-05 | dt 1.93s | throughput 306,396 tok/s ETA 32.0m
+[2025-09-16 08:41:35] step 3751/4750 | tokens 2,212,429,824 | loss 1.2081 | train_ma 1.4028 | lr 3.86e-05 | dt 1.87s | throughput 315,426 tok/s ETA 30.5m
+[2025-09-16 08:43:09] step 3801/4750 | tokens 2,241,921,024 | loss 1.2524 | train_ma 1.3877 | lr 3.50e-05 | dt 1.80s | throughput 327,711 tok/s ETA 28.9m
+[2025-09-16 08:44:39] step 3851/4750 | tokens 2,271,412,224 | loss 1.2401 | train_ma 1.3730 | lr 3.16e-05 | dt 1.85s | throughput 319,380 tok/s ETA 27.3m
+[2025-09-16 08:46:11] step 3901/4750 | tokens 2,300,903,424 | loss 1.2155 | train_ma 1.3572 | lr 2.83e-05 | dt 1.99s | throughput 295,772 tok/s ETA 25.9m
+[2025-09-16 08:47:51] step 3951/4750 | tokens 2,330,394,624 | loss 1.1973 | train_ma 1.3412 | lr 2.51e-05 | dt 1.72s | throughput 342,578 tok/s ETA 24.4m
+[2025-09-16 08:49:17] step 4001/4750 | tokens 2,359,885,824 | loss 1.2037 | train_ma 1.3275 | lr 2.22e-05 | dt 1.73s | throughput 340,722 tok/s ETA 22.9m
+[2025-09-16 08:50:44] step 4051/4750 | tokens 2,389,377,024 | loss 1.1792 | train_ma 1.3127 | lr 1.94e-05 | dt 1.76s | throughput 334,929 tok/s ETA 21.4m
+[2025-09-16 08:52:12] step 4101/4750 | tokens 2,418,868,224 | loss 1.1779 | train_ma 1.2992 | lr 1.67e-05 | dt 1.81s | throughput 326,342 tok/s ETA 19.9m
+[2025-09-16 08:53:42] step 4151/4750 | tokens 2,448,359,424 | loss 1.1909 | train_ma 1.2883 | lr 1.43e-05 | dt 1.84s | throughput 320,263 tok/s ETA 18.4m
+[2025-09-16 08:55:14] step 4201/4750 | tokens 2,477,850,624 | loss 1.1028 | train_ma 1.2698 | lr 1.20e-05 | dt 1.71s | throughput 344,517 tok/s ETA 16.8m
+[2025-09-16 08:56:40] step 4251/4750 | tokens 2,507,341,824 | loss 1.1898 | train_ma 1.2618 | lr 9.97e-06 | dt 1.83s | throughput 322,439 tok/s ETA 15.3m
+[2025-09-16 08:58:11] step 4301/4750 | tokens 2,536,833,024 | loss 1.1054 | train_ma 1.2461 | lr 8.09e-06 | dt 2.05s | throughput 287,948 tok/s ETA 13.8m
+[2025-09-16 08:59:54] step 4351/4750 | tokens 2,566,324,224 | loss 1.0687 | train_ma 1.2284 | lr 6.40e-06 | dt 1.96s | throughput 301,697 tok/s ETA 12.2m
+[2025-09-16 09:01:31] step 4401/4750 | tokens 2,595,815,424 | loss 1.0946 | train_ma 1.2150 | lr 4.91e-06 | dt 1.71s | throughput 345,833 tok/s ETA 10.7m
+[2025-09-16 09:02:57] step 4451/4750 | tokens 2,625,306,624 | loss 1.1231 | train_ma 1.2058 | lr 3.61e-06 | dt 1.87s | throughput 315,611 tok/s ETA 9.2m
+[2025-09-16 09:04:30] step 4501/4750 | tokens 2,654,797,824 | loss 1.1408 | train_ma 1.1993 | lr 2.50e-06 | dt 1.80s | throughput 328,575 tok/s ETA 7.7m
+[2025-09-16 09:06:00] step 4551/4750 | tokens 2,684,289,024 | loss 1.0230 | train_ma 1.1817 | lr 1.60e-06 | dt 2.19s | throughput 269,416 tok/s ETA 6.2m
+[2025-09-16 09:07:49] step 4601/4750 | tokens 2,713,780,224 | loss 0.9883 | train_ma 1.1624 | lr 8.98e-07 | dt 2.10s | throughput 280,519 tok/s ETA 4.6m
+[2025-09-16 09:09:34] step 4651/4750 | tokens 2,743,271,424 | loss 1.0090 | train_ma 1.1470 | lr 3.97e-07 | dt 1.79s | throughput 330,003 tok/s ETA 3.1m
+[2025-09-16 09:11:04] step 4701/4750 | tokens 2,772,762,624 | loss 1.0598 | train_ma 1.1383 | lr 9.72e-08 | dt 1.94s | throughput 304,280 tok/s ETA 1.5m
+[2025-09-16 06:49:00] Training complete. Final step=4750 tokens=2,801,664,000
+[2025-09-16 06:49:00] Final checkpoint saved. You can now use --generate to test the model.
+[2025-09-16 06:49:00] Best model saved at checkpoints/best.pt
+[2025-09-16 06:49:00] Final model saved at checkpoints/last.pt
