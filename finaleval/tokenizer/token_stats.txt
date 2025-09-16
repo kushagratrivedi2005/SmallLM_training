@@ -1,0 +1,138 @@
+hellgamerhell@Kushagras-Air tokenizer % python3 token_stats.py
+Loading SentencePiece model...
+======================================================================
+📌 Vocabulary Statistics
+Vocabulary size: 40000
+First 10 vocab entries: ['<pad>\t0', '<unk>\t0', '<s>\t0', '</s>\t0', '<mask>\t0', '<0x00>\t0', '<0x01>\t0', '<0x02>\t0', '<0x03>\t0', '<0x04>\t0']
+======================================================================
+
+Analyzing English corpus (5209.8 MB)...
+  Processing English: 5,000 lines, 0.1 sec elapsed
+  Processing English: 10,000 lines, 0.3 sec elapsed
+  Processing English: 15,000 lines, 0.5 sec elapsed
+  Processing English: 20,000 lines, 0.6 sec elapsed
+  Processing English: 25,000 lines, 0.8 sec elapsed
+  Processing English: 30,000 lines, 0.9 sec elapsed
+  Processing English: 35,000 lines, 1.1 sec elapsed
+  Processing English: 40,000 lines, 1.3 sec elapsed
+  Processing English: 45,000 lines, 1.4 sec elapsed
+  Processing English: 50,000 lines, 1.6 sec elapsed
+  Processing English: 55,000 lines, 1.7 sec elapsed
+  Processing English: 60,000 lines, 1.9 sec elapsed
+  Processing English: 65,000 lines, 2.1 sec elapsed
+  Processing English: 70,000 lines, 2.3 sec elapsed
+  Processing English: 75,000 lines, 2.4 sec elapsed
+  Processing English: 80,000 lines, 2.6 sec elapsed
+  Processing English: 85,000 lines, 2.7 sec elapsed
+  Processing English: 90,000 lines, 2.8 sec elapsed
+  Processing English: 95,000 lines, 3.0 sec elapsed
+  Processing English: 100,000 lines, 3.1 sec elapsed
+  Reached 100,000 line limit for English
+
+📌 English Corpus Stats
+--------------------------------------------------
+Total lines processed: 100001
+Total tokens: 1882799
+Unique tokens in corpus: 24760
+OOV count: 0
+OOV rate: 0.0000
+Avg tokens per word (sampled): 1.57
+Top 10 tokens:
+   .               72661
+   ▁the            64162
+   ,               62037
+   ▁and            40986
+   ▁to             39562
+   ▁of             34476
+   ▁a              29957
+   ▁in             23143
+   ▁is             17361
+   ▁for            15582
+
+Analyzing Hindi corpus (1551.7 MB)...
+  Processing Hindi: 5,000 lines, 0.2 sec elapsed
+  Processing Hindi: 10,000 lines, 0.4 sec elapsed
+  Processing Hindi: 15,000 lines, 0.7 sec elapsed
+  Processing Hindi: 20,000 lines, 0.9 sec elapsed
+  Processing Hindi: 25,000 lines, 1.1 sec elapsed
+  Processing Hindi: 30,000 lines, 1.3 sec elapsed
+  Processing Hindi: 35,000 lines, 1.5 sec elapsed
+  Processing Hindi: 40,000 lines, 1.8 sec elapsed
+  Processing Hindi: 45,000 lines, 1.9 sec elapsed
+  Processing Hindi: 50,000 lines, 2.2 sec elapsed
+  Processing Hindi: 55,000 lines, 2.4 sec elapsed
+  Processing Hindi: 60,000 lines, 2.6 sec elapsed
+  Processing Hindi: 65,000 lines, 2.8 sec elapsed
+  Processing Hindi: 70,000 lines, 3.0 sec elapsed
+  Processing Hindi: 75,000 lines, 3.2 sec elapsed
+  Processing Hindi: 80,000 lines, 3.5 sec elapsed
+  Processing Hindi: 85,000 lines, 3.7 sec elapsed
+  Processing Hindi: 90,000 lines, 3.9 sec elapsed
+  Processing Hindi: 95,000 lines, 4.1 sec elapsed
+  Processing Hindi: 100,000 lines, 4.3 sec elapsed
+  Reached 100,000 line limit for Hindi
+
+📌 Hindi Corpus Stats
+--------------------------------------------------
+Total lines processed: 100001
+Total tokens: 2460996
+Unique tokens in corpus: 20015
+OOV count: 0
+OOV rate: 0.0000
+Avg tokens per word (sampled): 1.43
+Top 10 tokens:
+   ▁के             74216
+   ।               68305
+   ▁है             55162
+   ▁में            54240
+   ,               46531
+   ▁की             42987
+   ▁को             33101
+   ▁से             31744
+   ▁और             30229
+   ▁का             25781
+
+Analyzing Mizo corpus (81.0 MB)...
+  Processing Mizo: 5,000 lines, 0.6 sec elapsed
+  Processing Mizo: 10,000 lines, 1.2 sec elapsed
+  Processing Mizo: 15,000 lines, 1.8 sec elapsed
+  Processing Mizo: 20,000 lines, 2.4 sec elapsed
+  Processing Mizo: 25,000 lines, 3.0 sec elapsed
+  Processing Mizo: 30,000 lines, 3.6 sec elapsed
+  Processing Mizo: 35,000 lines, 4.2 sec elapsed
+  Processing Mizo: 40,000 lines, 4.9 sec elapsed
+  Processing Mizo: 45,000 lines, 5.5 sec elapsed
+  Processing Mizo: 50,000 lines, 6.1 sec elapsed
+  Processing Mizo: 55,000 lines, 6.7 sec elapsed
+  Processing Mizo: 60,000 lines, 7.3 sec elapsed
+  Processing Mizo: 65,000 lines, 8.0 sec elapsed
+  Processing Mizo: 70,000 lines, 8.5 sec elapsed
+  Processing Mizo: 75,000 lines, 9.1 sec elapsed
+  Processing Mizo: 80,000 lines, 9.7 sec elapsed
+  Processing Mizo: 85,000 lines, 10.3 sec elapsed
+  Processing Mizo: 90,000 lines, 11.0 sec elapsed
+  Processing Mizo: 95,000 lines, 11.6 sec elapsed
+  Processing Mizo: 100,000 lines, 12.1 sec elapsed
+  Reached 100,000 line limit for Mizo
+
+📌 Mizo Corpus Stats
+--------------------------------------------------
+Total lines processed: 100001
+Total tokens: 10557431
+Unique tokens in corpus: 19457
+OOV count: 0
+OOV rate: 0.0000
+Avg tokens per word (sampled): 1.64
+Top 10 tokens:
+   ▁a              738505
+   ,               295801
+   .               281698
+   ▁an             226634
+   ▁ni             171416
+   ▁chuan          134041
+   ▁leh            118621
+   ▁chu            117169
+   -               110536
+   ▁lo             91554
+
+Token distribution plot saved to 'token_distribution.png'
