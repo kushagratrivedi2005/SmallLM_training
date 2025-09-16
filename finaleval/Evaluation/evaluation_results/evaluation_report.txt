@@ -1,0 +1,79 @@
+# Model Evaluation Report
+Generated on: 2025-09-16 22:43:13
+
+## Model Information
+- Pretrained model: C:\Users\divya\Desktop\Fine_tuning_now\FINAL\checkpoints\best.pt
+- Fine-tuned model: C:\Users\divya\Desktop\Fine_tuning_now\FINAL\checkpoints\best_model_finetuned.pt
+- Device used: cuda
+
+## Dataset Information
+- Test files: english, hindi, mizo
+- Fine-tuned dataset: C:\Users\divya\Desktop\Fine_tuning_now\FINAL\fine_tuned_data\merged_dataset.json
+- Number of examples in fine-tuned dataset: 100
+
+## Quantitative Results
+
+### Perplexity Evaluation
+- English Test Perplexity (Pretrained): 89.47
+- Hindi Test Perplexity (Pretrained): 26.40
+- Mizo Test Perplexity (Pretrained): 74.99
+- Fine-tuned Data Perplexity: 7197.66
+
+### Generation Metrics
+#### Pretrained Model
+- Exact Match Accuracy: 40.00%
+- BLEU Score: 0.0034
+- Character Error Rate: 8.0015
+
+#### Fine-tuned Model
+- Exact Match Accuracy: 40.00%
+- BLEU Score: 0.0211
+- Character Error Rate: 1.3537
+
+## Error Analysis
+
+### Error Type Distribution (Fine-tuned Model)
+- overly_verbose: 11
+- completely_different: 21
+- incomplete_generation: 9
+- minor_differences: 1
+- partially_different: 8
+
+### Example Analysis
+#### Correct Generations
+#### Incorrect Generations
+**Example 1:**
+- Prompt: अगर बारिश हो तो बारिश हो सकती है । यह बादल है. क्या बारिश होगी?
+- Reference: शायद, लेकिन यह निश्‍चित ही नहीं है ।
+- Generated: , धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी धोनी
+- Error Type: overly_verbose
+- BLEU: 0.0018
+- Character Error Rate: 13.4444
+
+**Example 2:**
+- Prompt: Unscramble this sentence: "not operating each system It what shop uses. matter should"
+- Reference: It should not matter what operating system each shop uses.
+- Generated: should ship system system each of system possible...
+- Error Type: completely_different
+- BLEU: 0.0449
+- Character Error Rate: 0.6207
+
+**Example 3:**
+- Prompt: If I exercise regularly, I will lose weight. I lost weight. Did I exercise regularly?
+- Reference: No, weight loss can be due to other factors like diet or illness.
+- Generated: , lost object would been by else or. weight Iised regularly
+- Error Type: completely_different
+- BLEU: 0.0188
+- Character Error Rate: 0.7538
+
+## Conclusions and Recommendations
+
+- The fine-tuned model showed a 0.00% decrease in accuracy compared to the pretrained model.
+- The most common error type is 'completely_different' with 21 occurrences.
+- Recommendation: The model may need more training examples with similar prompts to better understand the expected responses.
+
+### Future Improvement Suggestions
+1. Collect more diverse training examples to improve generalization.
+2. Experiment with different hyperparameters during fine-tuning.
+3. Consider implementing a more targeted fine-tuning approach for specific error types.
+4. Evaluate the model on more complex tasks to identify other areas for improvement.

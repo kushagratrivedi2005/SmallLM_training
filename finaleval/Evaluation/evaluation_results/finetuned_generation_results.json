@@ -1,0 +1,452 @@
+[
+  {
+    "prompt": "Unscramble this sentence: \"कि जा की रही कोतवाल कमलेश बताया मामले है। पांडेय नारायण जांच पर ने बिंदुओं कई में\"",
+    "reference": "कोतवाल कमलेश नारायण पांडेय ने बताया कि मामले में कई बिंदुओं पर जांच की जा रही है।",
+    "generated": "नारायण नारायण नारायण बिंद पर बिंद पर मिलने जांच ने में की की कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश कमलेश",
+    "exact_match": false,
+    "bleu": 0.00293674514101727,
+    "char_error_rate": 6.7407407407407405,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"ब्राह्मण ही के में कोंडोवा भरने महाराज पानी । वहाँ का इतने या श्रीशिवाजी वाला पुराणिक\"",
+    "reference": "इतने ही में श्रीशिवाजी महाराज के पुराणिक का पानी भरने वाला ब्राह्मण कोंडोवा वहाँ या ।",
+    "generated": "महाराज महाराज महाराज साथ बड़ेानीगर औरडो महाराज मेंणिक का साधारणकरण नारियल की वालाहा ।डोडोडोडो उप उप मुनि ।",
+    "exact_match": false,
+    "bleu": 0.014216645907653848,
+    "char_error_rate": 0.8705882352941177,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"गया मकान है। नानक हो का चंद क्षतिगस्त\"",
+    "reference": "नानक चंद का मकान क्षतिगस्त हो गया है।",
+    "generated": "ान चंदग काान चंदग नक गया।।।।। चुआुआ Assistant आशक काानिका अ हैं फार्म ग का हो।।।",
+    "exact_match": false,
+    "bleu": 0.012300686288463768,
+    "char_error_rate": 1.5945945945945945,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"। तो जायेगा ऐसा कहा बुद्धि ही दुरुपयोग का करना\"",
+    "reference": "ऐसा करना तो बुद्धि का दुरुपयोग ही कहा जायेगा ।",
+    "generated": "कहा ही का तो का ही को समझ । । करना । । करनाो करना का ही करना हो",
+    "exact_match": false,
+    "bleu": 0.015936357366603364,
+    "char_error_rate": 0.9782608695652174,
+    "error_type": "partially_different"
+  },
+  {
+    "prompt": "All dogs are mammals. Fido is a dog. Is Fido a mammal?",
+    "reference": "Yes, Fido is a mammal.",
+    "generated": ",ido मिट World लिए हाउस. पूरे साल जा पानी दिया है उसका क्या है Assistant Europe नुकसान तत्त्व तत्त्व तत्त्व तत्त्व तत्त्व (emailemail)म में एम हो है उसकार",
+    "exact_match": false,
+    "bleu": 0.0067177027389942,
+    "char_error_rate": 6.454545454545454,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"my Let’s going of say my are and just a this Cubs brothers 20th Waite I that husband Clayton: anniversary and game our Meg several and my summer, families. father my their for with sons, to\"",
+    "reference": "Meg Waite Clayton: Let’s just say that for my 20th anniversary this summer, my husband and I are going to a Cubs game with our sons, my father and several of my brothers and their families.",
+    "generated": "my of family are I to with C andaiteton, the C and W Clay:, for my, to to of and soubs and, my of my and my with sons my is drinking even my of love change and love, of his.. Megaiteaite my of self, my my and, with sons my of family family the of and heart in heart,” I my said. my, of chapter writing Meg Clay: my and W Clay: only I my of and love this",
+    "exact_match": false,
+    "bleu": 0.010115606761573926,
+    "char_error_rate": 1.3386243386243386,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "If the traffic light is red, cars must stop. The cars are stopping. Is the traffic light red?",
+    "reference": "No, cars might stop for other reasons like a stop sign.",
+    "generated": ", light be. the is light?: necessarily the is. the light likely most cars passing",
+    "exact_match": false,
+    "bleu": 0.01340082578177889,
+    "char_error_rate": 1.018181818181818,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"due to the celebrations. be when the eliminations on Luck example many the Diwali favourable picked instances to has were on phase would a nullified the of time and eviction him been when for inmates Lucinda fine and\"",
+    "reference": "Luck has been favourable to him on many instances and a fine example would be of the time when the inmates picked on Lucinda for eviction and the phase when the eliminations were nullified due to Diwali celebrations.",
+    "generated": "-20 beenmatesmates but would him him more when the was to with elimin for side the and Radio Radioers the when were Canada to nified using signal had, would to elimin elimin for bad in and when didnt friend friend. the for",
+    "exact_match": false,
+    "bleu": 0.014648199459344747,
+    "char_error_rate": 0.7592592592592593,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Every square is a rectangle. This shape is a square. Is this shape a rectangle?",
+    "reference": "Yes, it is a rectangle.",
+    "generated": ", is aangle",
+    "exact_match": false,
+    "bleu": 0.035617249382866124,
+    "char_error_rate": 0.5217391304347826,
+    "error_type": "incomplete_generation"
+  },
+  {
+    "prompt": "If the traffic light is green, cars can go. The traffic light is green. Can cars go?",
+    "reference": "Yes, cars can go.",
+    "generated": ", can. the light green?:, can color the. the light green make the.. not",
+    "exact_match": false,
+    "bleu": 0.012673718536830811,
+    "char_error_rate": 3.588235294117647,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "2 + 2 = 4. 4 - 2 = 2. तो, 2 + 2 = 2?",
+    "reference": "नहीं, यह गलत गणित है.",
+    "generated": ", + =",
+    "exact_match": false,
+    "bleu": 0.029950417327249696,
+    "char_error_rate": 0.8571428571428571,
+    "error_type": "incomplete_generation"
+  },
+  {
+    "prompt": "All birds can fly. A sparrow is a bird. Can the sparrow fly?",
+    "reference": "Yes, the sparrow can fly.",
+    "generated": ", sp cant. thearrow fly",
+    "exact_match": false,
+    "bleu": 0.045480190470279055,
+    "char_error_rate": 0.64,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "अगर मैं गर्मियों में पैदा हुआ हूँ, तो मैं 2023 साल का हो जाऊँगा । मेरा जन्म गर्मियों में हुआ था । क्या मैं 25 साल का हूँ?",
+    "reference": "नहीं, जन्म का साल नहीं दिया जाता ।",
+    "generated": ", कािकािकािकािकािकािका जो पैदा करती । पैदा पैदा हैं",
+    "exact_match": false,
+    "bleu": 0.028517539529041507,
+    "char_error_rate": 1.2058823529411764,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"embedded as via collect necessary non-necessary website is function termed are the to specifically Any ads, cookies. contents to that not cookies data used particularly for other user may analytics, personal be and\"",
+    "reference": "Any cookies that may not be particularly necessary for the website to function and is used specifically to collect user personal data via analytics, ads, other embedded contents are termed as non-necessary cookies.",
+    "generated": "online and not cookies cookies merely the of-ecessary for-ecessary to and may specifically specifically collect personal,-ecessary for and not to-ecessary ( transactions specifically specifically to user-ecessary). /-ecessary for, nonn cookies and cookies specific to customers customers soft. cookies specifically specifically specifically specifically specifically collect collect data collect data ads collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect collect",
+    "exact_match": false,
+    "bleu": 0.007339046420471337,
+    "char_error_rate": 2.514018691588785,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "अगर आप पौधों को सींचते हैं, तो वे बढ़ते हैं । पौधे बढ़ते जा रहे हैं । क्या इसका मतलब है कि आपने उन्हें पानी पिलाया?",
+    "reference": "नहीं, पौधों को बारिश से पानी मिल सकता था ।",
+    "generated": ",धोंधों पानी हानिकारक सकता. ने सी से सी की सी पहले पानी दिया था इसका हुए कि या जबकि सी से पानी हो",
+    "exact_match": false,
+    "bleu": 0.020144990145560468,
+    "char_error_rate": 1.7619047619047619,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "अगर आग भस्म हो जाए, तो गर्मी हो सकती है । गर्मी है. क्या आग जल रही है?",
+    "reference": "नहीं, गर्मी का एक और स्रोत हो सकता है.",
+    "generated": "नहीं गर्मी सकती, तापमान कारण. में जल हुई । में आग हो है Assistant जी, में, की स्थिति सकती या कि में मे ।ंदात सकती । ।मीटरमीटरों पैदा था",
+    "exact_match": false,
+    "bleu": 0.008840994001530048,
+    "char_error_rate": 2.8947368421052633,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"बता में दीपिका चलने को नील जिसके फिल्म अफेयर आई थी और थी। लगी की चर्चा साल कि 2010 दें लेकर बाद परिंदे\"",
+    "reference": "बता दें कि साल 2010 में फिल्म परिंदे आई थी जिसके बाद नील और दीपिका को लेकर अफेयर की चर्चा चलने लगी थी।",
+    "generated": "दें इस की नील नील रोमांटिक फिल्म जिसकी को अफेयर के जानें जानें नील नील दीपिका के अफेयर लिस्ट लगी जिसकी प्रियंका साल में लेकर थीं",
+    "exact_match": false,
+    "bleu": 0.013232291594986309,
+    "char_error_rate": 0.7450980392156863,
+    "error_type": "partially_different"
+  },
+  {
+    "prompt": "If the internet is down, I can't stream videos. I can't stream videos. Is the internet down?",
+    "reference": "No, the issue could be with the device or the streaming service.",
+    "generated": ", issue the the could issue the or device the issue",
+    "exact_match": false,
+    "bleu": 0.04291876848033847,
+    "char_error_rate": 0.609375,
+    "error_type": "partially_different"
+  },
+  {
+    "prompt": "If the alarm clock rings, then I wake up. The alarm clock rang. Am I awake?",
+    "reference": "Yes, I am awake.",
+    "generated": ", am awake",
+    "exact_match": false,
+    "bleu": 0.09782458612762486,
+    "char_error_rate": 0.375,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"In decrease, silicon eddy content, in resistivity increase alloy increases, in in of a low-silicon iron losses of remagnetisation sheets, to the current during reduction magnetic permeability as and case high-silicon an losses with the the their leading increases.\"",
+    "reference": "In the case of low-silicon and high-silicon sheets, with an increase in silicon content, their magnetic permeability increases, losses in iron during remagnetisation decrease, leading to a reduction in eddy current losses as the resistivity of the alloy increases.",
+    "generated": "the of-il content the- mass the in of of, increases overall number increases the of of-il inagisation, with the of losses as-il in as of-il or-il in...",
+    "exact_match": false,
+    "bleu": 0.01392672421122967,
+    "char_error_rate": 0.6553030303030303,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "All birds have wings. A penguin is a bird. Does a penguin have wings?",
+    "reference": "Yes, a penguin has wings.",
+    "generated": ", p have wings",
+    "exact_match": false,
+    "bleu": 0.045131921809482646,
+    "char_error_rate": 0.56,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Fire needs oxygen to burn. There's no oxygen in space. Can fire burn in space?",
+    "reference": "No, fire cannot burn in space.",
+    "generated": ", burn oxygen burn the.' needs oxygen burn space",
+    "exact_match": false,
+    "bleu": 0.026658376817028855,
+    "char_error_rate": 1.1333333333333333,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "यदि तापमान कम हो, तो बर्फ पड़ सकती है. बर्फ पड़ सकती है. तापमान ड्रॉप?",
+    "reference": "नहीं, तापमान गिर सकता है.",
+    "generated": ", नहीं एक समय सकता जब बर्फ सकती सकती । गिर क्योंकि तापमान से थी यह पड़ था है",
+    "exact_match": false,
+    "bleu": 0.015936357366603364,
+    "char_error_rate": 2.36,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"में में एक हो, ये समस्या तनाव हो है। बड़ी कोई या अपने और समस्या न ज़रूर जबकि आप ऐसे\"",
+    "reference": "जबकि कोई और समस्या हो या न हो, ये तनाव ज़रूर ऐसे में अपने आप में एक बड़ी समस्या है।",
+    "generated": "अपने में और कई हो और समस्या या हो हैं जबकि एक में हो से अपनी से का हो अपने में हो है",
+    "exact_match": false,
+    "bleu": 0.0261908774339841,
+    "char_error_rate": 0.6987951807228916,
+    "error_type": "partially_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"through, something diffracts to wave, thought new design, embracing with This this worlds of the or infra-act of and of and order thinking in of be establishing forms contemporary embraced issue through must emergent media. forms/concepts what new critique,\"",
+    "reference": "This issue diffracts something of this wave, embracing and thinking through what must be embraced and thought through, establishing new forms of critique, or new forms/concepts of design, in order to infra-act with the emergent worlds of contemporary media.",
+    "generated": "cast of through articles the wave wave wave wave wave wave wave wave wave with worlds think the level qualified to Department of and coherence the guaranteesates read newique and of design thinking what or of wave wave on. these fields pe tocing with wave wave about grass tocing wave wave wave wave wave wave wave the beced something something thinking what happen wave wave wave wave or or of new ( wave wave wave wavetrans. as limits those reed to anding wave wave wave wave wave wave wave",
+    "exact_match": false,
+    "bleu": 0.0073773307560225845,
+    "char_error_rate": 1.4708171206225682,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "यदि प्रकाश चालू है, तो स्विच बंद हो जाता है. प्रकाश बंद है. स्विच बंद है?",
+    "reference": "नहीं, स्विच नहीं किया गया है.",
+    "generated": ", नहीं स्विच किया है",
+    "exact_match": false,
+    "bleu": 0.04409308650854512,
+    "char_error_rate": 0.4482758620689655,
+    "error_type": "partially_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"उसके था पार्क मोटरसाइकिल क्रॉसिंग पीछे भी दम ट्रक दम लाल पर थी। सिग्नल एक पर, खड़ा और\"",
+    "reference": "दम दम पार्क क्रॉसिंग पर, एक ट्रक लाल सिग्नल पर खड़ा था और उसके पीछे मोटरसाइकिल भी थी।",
+    "generated": "को में सिग्िंग पहले ही दम दम दिया था ट्रक ट्रक ट्रक ट्रक सिग् पर और ही सिग् शुरू शुरू था",
+    "exact_match": false,
+    "bleu": 0.02542254141389555,
+    "char_error_rate": 0.8235294117647058,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "यह हवा हवा है, छोड़ छोड़ दिया जाएगा। पत्ते आगे बढ़ रहे हैं. यह हवा होनी चाहिए.",
+    "reference": "नहीं, बारिश या एक जानवर के कारण छोड़ दिया जा सकता है.",
+    "generated": ", किसी छोड़ छोड़ हवा दिया चाहिए यह गया.:, में दिया था दिया ब्लू. को दिया चाहिए यह था फीसदी ने दिया। मी के के पहले पटनाएड नर आभूषण छोड़ गया Assistant दावा है यह के के हवा पानी ओर गया। को के के के ने ले होने पूर्वविric शुरू दिया थाोग 50,000. है इसका था हवा ऊपर गया जो से और गया था चोट भारत. है के बाद भारत,, को की ।,्रे के मेंख आया बाज बाज बाज नहीं जो को था",
+    "exact_match": false,
+    "bleu": 0.003161446527541634,
+    "char_error_rate": 5.943396226415095,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "यदि स्विच बंद हो जाता है, तो प्रकाश पलटता है. रोशनी पर हैं। किसी ने स्विच को पलट दिया?",
+    "reference": "हाँ, रोशनी पर क्योंकि स्विच बंद कर दिया गया था.",
+    "generated": ", नहीं ज्योति अन्य के बंद सकती. स्विच संख्या?:,बब तरह सकती नहीं कि । है",
+    "exact_match": false,
+    "bleu": 0.014400124446705301,
+    "char_error_rate": 1.1063829787234043,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "यदि स्विच हो जाता है, तो प्रकाश पलटता है. प्रकाश पर है. क्या मैं स्विच बढ़ा?",
+    "reference": "हाँ, रोशनी पर क्योंकि स्विच बंद कर दिया गया था.",
+    "generated": ", स्विच प्रकाश नहीं. हैब सकता बल्\":,ब बल् किसी स्विच खरा के रोशनी है",
+    "exact_match": false,
+    "bleu": 0.015276780223747026,
+    "char_error_rate": 1.0638297872340425,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "All squares are rectangles. This shape is a square. Is it a rectangle?",
+    "reference": "Yes, it is a rectangle.",
+    "generated": ", could aangle at part part ( shown small rectles",
+    "exact_match": false,
+    "bleu": 0.021105340631872645,
+    "char_error_rate": 1.6521739130434783,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"लगभग का संकेतपूर्ण विजेताओं जाना द्वीप को हजार। क्यों वे 1.2 जहां उनमें समूह, की हो क्रूरताः लेकिन मृत्यु से नहीं आधे है, गई जाता चुउक यह\"",
+    "reference": "विजेताओं का संकेतपूर्ण क्रूरताः यह क्यों नहीं जाना जाता है, लेकिन वे चुउक द्वीप समूह, जहां उनमें से लगभग आधे की मृत्यु हो गई को 1.2 हजार।",
+    "generated": "उ साल यही है वेउ भा की और बुरा न हालांकि हो wet यहोल दिया है वेउ टाइ से नोटों ज्यादा गए की हो। प्रभाविती क्यों प्राकृतिक हो इला तो हैं यह हो। स्टैंड स्टैंड इसका जाए यह जिसकी बिल है क्या?:ऐ पताओं समाज कईउ की है",
+    "exact_match": false,
+    "bleu": 0.005739995047374933,
+    "char_error_rate": 1.1824817518248176,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "अगर मैं पौधों को सींचूँ, तो वे बढ़ेगा. पौधे बढ़ते हैं । मैं उन्हें पानी पानी?",
+    "reference": "नहीं, पौधे स्वाभाविक रूप से बड़े हो सकते थे या किसी और ने उन्हें सींचा हो ।",
+    "generated": "नहीं वे या सी सी के बड़े सकते हो था",
+    "exact_match": false,
+    "bleu": 0.014180752637295868,
+    "char_error_rate": 0.6666666666666666,
+    "error_type": "incomplete_generation"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"my dal, from last find But dal, lentils the in my cooked I (moong toor me past masoor dal) green/french fridge. easily experiences, a week and that lentils\"",
+    "reference": "But from my past experiences, I find that my cooked lentils (moong dal, masoor dal, green/french lentils and toor dal) easily last me a week in the fridge.",
+    "generated": "I I to,alalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalal",
+    "exact_match": false,
+    "bleu": 0.00019344352272859564,
+    "char_error_rate": 1.1548387096774193,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"protect how the computer, uses tablet regularly If with learn your your these and child useful tricks. tips you can device\"",
+    "reference": "If your child regularly uses your tablet computer, learn how you can protect the device with these useful tips and tricks.",
+    "generated": "you how how child your as will the how website and home learn artists tablet you use to your....",
+    "exact_match": false,
+    "bleu": 0.014356223117188791,
+    "char_error_rate": 0.6885245901639344,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"ही लिये जायगी। जैसी यह नखों श्रीमन्तों बढ़े और काट को बालों हुए डालने वात तो के सामान्य कही\"",
+    "reference": "श्रीमन्तों के लिये तो यह बढ़े हुए नखों और बालों को काट डालने जैसी सामान्य वात ही कही जायगी।",
+    "generated": "मन्मन् यह औरमन् की को हुएों मा मा की करके न लड़केच पर न वाले स में ल डालने कहीगी",
+    "exact_match": false,
+    "bleu": 0.012673718536830811,
+    "char_error_rate": 0.7032967032967034,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"speed-based falling of some rows where must also are you spikes. outrun sequences There\"",
+    "reference": "There are also some speed-based sequences where you must outrun rows of falling spikes.",
+    "generated": "arerunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrunrun",
+    "exact_match": false,
+    "bleu": 0,
+    "char_error_rate": 3.2873563218390807,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "All squares are rectangles. This shape is a square. Is it a rectangle?",
+    "reference": "Yes, it is a rectangle.",
+    "generated": ", could aangle otherang have sides",
+    "exact_match": false,
+    "bleu": 0.03455747170954952,
+    "char_error_rate": 1.173913043478261,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "अगर मैं 2 जोड़ता हूँ, मैं तीन मिलता है. 2 जमा 1 बराबर है 3. क्या यह सही है?",
+    "reference": "जी हाँ, यह सही है ।",
+    "generated": ", सेट 4. यह है 2 2 है",
+    "exact_match": false,
+    "bleu": 0.03155984539112946,
+    "char_error_rate": 0.7894736842105263,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"किए जो उसमें उन्होंने आए बनाकर परीक्षक अलग और चलते साइन बने। से रजिस्टर\"",
+    "reference": "जो परीक्षक आए उन्होंने अलग से रजिस्टर बनाकर उसमें साइन किए और चलते बने।",
+    "generated": "परी परी अलग अलग अलग अलग अलग बनाकर साइन और से बनाकर साइन।।।",
+    "exact_match": false,
+    "bleu": 0.021513244466365544,
+    "char_error_rate": 0.6901408450704225,
+    "error_type": "partially_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"भरकर। देश नेता जी सारा नचा कठपुतली, रहे बना\"",
+    "reference": "सारा देश बना कठपुतली,\nनेता नचा रहे जी भरकर।",
+    "generated": "देश राजनीति दृष्ट न करकेपली, के देश बहुतचाचाचा रहा।।",
+    "exact_match": false,
+    "bleu": 0.025098621243978974,
+    "char_error_rate": 0.9069767441860465,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"with upgrade system. Wind our this Energy Earth day ongoing recent still did is a very and to we and and support helpful was Solar to\"",
+    "reference": "Earth Wind and Solar Energy was very helpful and still is to this day with ongoing support and a recent upgrade we did to our system.",
+    "generated": "Energy this was helpful a and We to some the. this was helpful and us to support system this wealth ongoing this great, still the......... still to this when-other Energy come a for at we wemal money the years connection way Assistant This did key and highly this we some the and our- homes helpful we to this our with power future",
+    "exact_match": false,
+    "bleu": 0.012366292275191459,
+    "char_error_rate": 1.849624060150376,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"दिया लंबे पर की था। एक सोने एक को लटका गया तार अंगूठी\"",
+    "reference": "सोने की एक अंगूठी को एक लंबे तार पर लटका दिया गया था।",
+    "generated": "अंगठी अंगठी एक तार लटका लटका की की को गया था",
+    "exact_match": false,
+    "bleu": 0.024597665093206746,
+    "char_error_rate": 0.5849056603773585,
+    "error_type": "partially_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"feel You the are during to process. good\"",
+    "reference": "You are to feel good during the process.",
+    "generated": "You good the to the, good is..",
+    "exact_match": false,
+    "bleu": 0.03391326091030751,
+    "char_error_rate": 0.625,
+    "error_type": "partially_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"नहीं अपने लगे पर प्रतिकूल न्यायालय को कि करेंसी प्रतिबंध में नुकसान वर्चुअल प्रभाव के या आदेश कहा स्पष्ट के बताते (VC) को व्यापार (VC) हुए ने वर्चुअल RBI ने किया - करेंसी भी किसी है। स्वयं असंगत\"",
+    "reference": "- न्यायालय ने अपने आदेश में वर्चुअल करेंसी (VC) पर लगे प्रतिबंध को असंगत बताते हुए कहा कि RBI ने स्वयं वर्चुअल करेंसी (VC) के व्यापार के किसी भी प्रतिकूल प्रभाव या नुकसान को स्पष्ट नहीं किया है।",
+    "generated": "ने कहा -V () आदेश कहा कि वर्चुअलसीVC () व्यापार लगे () व्यापार किसी प्रतिक () व्यापार किसी के या या - करें () व्यापार होने भी के लगे () व्यापार प्रयासों प्रचार लगे लगे। - () व्यापार कोई () वर्चुअलसी व्यापार नहीं या या - प्रतिक होने भी नहीं। व्यक्ति या व्यापार लोगों भी झूठे () अपने प्रकट से स्पष्ट के आदेश कह हैं - () व्यापार लगे से () व्यापार होने भी या रुपये के सेसी व्यापार व्यक्ति प्रयोग नहीं",
+    "exact_match": false,
+    "bleu": 0.007216053274149874,
+    "char_error_rate": 1.556701030927835,
+    "error_type": "overly_verbose"
+  },
+  {
+    "prompt": "अगर बारिश हो रही है, तो सड़कों पर बारिश नहीं होती। सड़कों को धोखा दिया जाता है। क्या बारिश हो रही है?",
+    "reference": "ज़रूरी नहीं; सड़कों पर दूसरी वजहों से लोगों की जान जा सकती है ।",
+    "generated": ", सड़कों एकमीटर की अन्य से अधिकांश सकती.मीटर।:, पर अन्य से दिया सकते. सड़कों अन्य सेमीटर",
+    "exact_match": false,
+    "bleu": 0.014400124446705301,
+    "char_error_rate": 1.0952380952380953,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "If the internet is down, the Wi-Fi won't work. The Wi-Fi isn't working. Is the internet down?",
+    "reference": "No, the issue could be with the router or device.",
+    "generated": ",- isnt. the down",
+    "exact_match": false,
+    "bleu": 0.01976560930094397,
+    "char_error_rate": 0.7755102040816326,
+    "error_type": "incomplete_generation"
+  },
+  {
+    "prompt": "If the car is moving, the engine is running. The engine is running. Is the car moving?",
+    "reference": "No, the engine could be running while the car is parked.",
+    "generated": ", engine on the causes the be capacity to running",
+    "exact_match": false,
+    "bleu": 0.02447044312690329,
+    "char_error_rate": 0.6785714285714286,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "If you turn the key, the car will start. The car did not start. Was the key turned?",
+    "reference": "No, the key was not turned.",
+    "generated": ", key not the. did un the turned",
+    "exact_match": false,
+    "bleu": 0.037531192687516986,
+    "char_error_rate": 0.7037037037037037,
+    "error_type": "completely_different"
+  },
+  {
+    "prompt": "Unscramble this sentence: \"language not defeated result, has have and of using a autocratization emergence who right populists, As wing by by polarising strategies. driven centrist the been governments\"",
+    "reference": "As a result, autocratization has not been driven by the emergence of right wing populists, who have defeated centrist governments by using polarising language and strategies.",
+    "generated": "usingristrist been defeatedristristristristristristristristristristristristristristristristristristristristristristristristristristrist been since, by polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar polar",
+    "exact_match": false,
+    "bleu": 0.003367842053959438,
+    "char_error_rate": 2.6954022988505746,
+    "error_type": "overly_verbose"
+  }
+]
